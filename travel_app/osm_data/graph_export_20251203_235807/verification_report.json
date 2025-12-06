@@ -1,0 +1,196 @@
+{
+  "nodes": {
+    "total_neo4j": 43967,
+    "total_exported": 43967,
+    "matched": 43924,
+    "missing_in_neo4j": [],
+    "missing_in_export": [],
+    "property_mismatches": [
+      {
+        "node_id": "city_4:7f741ed8-79a8-48ae-98d9-00838f6db129:23482",
+        "error": "Property 'updatedAt' differs: 2025-12-04T04:17:37.180000000+00:00 vs 2025-12-04T05:06:39.004000000+00:00"
+      },
+      {
+        "node_id": "country_4:7f741ed8-79a8-48ae-98d9-00838f6db129:23408",
+        "error": "Property 'updatedAt' differs: 2025-12-04T04:58:02.056000000+00:00 vs 2025-12-04T05:08:46.929000000+00:00"
+      },
+      {
+        "node_id": "city_Forestdale_Ma_Us",
+        "error": "Property 'updatedAt' differs: 2025-12-04T04:27:31.443000000+00:00 vs 2025-12-04T05:02:35.087000000+00:00"
+      },
+      {
+        "node_id": "city_4:7f741ed8-79a8-48ae-98d9-00838f6db129:23505",
+        "error": "Property 'updatedAt' differs: 2025-12-04T04:28:26.037000000+00:00 vs 2025-12-04T05:01:55.311000000+00:00"
+      },
+      {
+        "node_id": "city_4:7f741ed8-79a8-48ae-98d9-00838f6db129:39250",
+        "error": "Property 'updatedAt' differs: 2025-12-04T03:39:43.173000000+00:00 vs 2025-12-04T04:59:09.002000000+00:00"
+      },
+      {
+        "node_id": "state_4:7f741ed8-79a8-48ae-98d9-00838f6db129:23409",
+        "error": "Property 'updatedAt' differs: 2025-12-04T04:58:02.077000000+00:00 vs 2025-12-04T05:08:46.940000000+00:00"
+      },
+      {
+        "node_id": "city_4:7f741ed8-79a8-48ae-98d9-00838f6db129:23417",
+        "error": "Property 'updatedAt' differs: 2025-12-04T04:43:28.632000000+00:00 vs 2025-12-04T05:05:57.716000000+00:00"
+      },
+      {
+        "node_id": "city_4:7f741ed8-79a8-48ae-98d9-00838f6db129:25619",
+        "error": "Property 'updatedAt' differs: 2025-12-04T04:45:56.855000000+00:00 vs 2025-12-04T05:04:10.283000000+00:00"
+      },
+      {
+        "node_id": "city_4:7f741ed8-79a8-48ae-98d9-00838f6db129:23418",
+        "error": "Property 'updatedAt' differs: 2025-12-04T04:39:45.974000000+00:00 vs 2025-12-04T05:00:35.437000000+00:00"
+      },
+      {
+        "node_id": "city_4:7f741ed8-79a8-48ae-98d9-00838f6db129:27764",
+        "error": "Property 'updatedAt' differs: 2025-12-04T04:17:52.052000000+00:00 vs 2025-12-04T05:02:02.954000000+00:00"
+      },
+      {
+        "node_id": "city_4:7f741ed8-79a8-48ae-98d9-00838f6db129:30909",
+        "error": "Property 'updatedAt' differs: 2025-12-04T04:48:23.767000000+00:00 vs 2025-12-04T05:03:49.399000000+00:00"
+      },
+      {
+        "node_id": "city_4:7f741ed8-79a8-48ae-98d9-00838f6db129:25601",
+        "error": "Property 'updatedAt' differs: 2025-12-04T04:57:08.354000000+00:00 vs 2025-12-04T05:07:06.799000000+00:00"
+      },
+      {
+        "node_id": "city_4:7f741ed8-79a8-48ae-98d9-00838f6db129:26705",
+        "error": "Property 'updatedAt' differs: 2025-12-04T04:28:54.648000000+00:00 vs 2025-12-04T05:02:10.744000000+00:00"
+      },
+      {
+        "node_id": "city_4:7f741ed8-79a8-48ae-98d9-00838f6db129:26704",
+        "error": "Property 'updatedAt' differs: 2025-12-04T04:27:24.550000000+00:00 vs 2025-12-04T05:04:21.928000000+00:00"
+      },
+      {
+        "node_id": "city_4:7f741ed8-79a8-48ae-98d9-00838f6db129:27763",
+        "error": "Property 'updatedAt' differs: 2025-12-04T04:32:44.789000000+00:00 vs 2025-12-04T05:01:41.409000000+00:00"
+      },
+      {
+        "node_id": "city_4:7f741ed8-79a8-48ae-98d9-00838f6db129:23458",
+        "error": "Property 'updatedAt' differs: 2025-12-04T04:09:00.564000000+00:00 vs 2025-12-04T05:03:10.479000000+00:00"
+      },
+      {
+        "node_id": "city_4:7f741ed8-79a8-48ae-98d9-00838f6db129:27742",
+        "error": "Property 'updatedAt' differs: 2025-12-04T04:52:46.168000000+00:00 vs 2025-12-04T05:01:34.809000000+00:00"
+      },
+      {
+        "node_id": "city_4:7f741ed8-79a8-48ae-98d9-00838f6db129:25634",
+        "error": "Property 'updatedAt' differs: 2025-12-04T04:03:30.158000000+00:00 vs 2025-12-04T05:04:36.852000000+00:00"
+      },
+      {
+        "node_id": "city_4:7f741ed8-79a8-48ae-98d9-00838f6db129:23423",
+        "error": "Property 'updatedAt' differs: 2025-12-04T04:51:03.953000000+00:00 vs 2025-12-04T05:04:29.903000000+00:00"
+      },
+      {
+        "node_id": "city_4:7f741ed8-79a8-48ae-98d9-00838f6db129:25599",
+        "error": "Property 'updatedAt' differs: 2025-12-04T04:41:41.553000000+00:00 vs 2025-12-04T05:01:20.685000000+00:00"
+      },
+      {
+        "node_id": "city_4:7f741ed8-79a8-48ae-98d9-00838f6db129:23413",
+        "error": "Property 'updatedAt' differs: 2025-12-04T04:58:02.088000000+00:00 vs 2025-12-04T05:02:28.239000000+00:00"
+      },
+      {
+        "node_id": "city_4:7f741ed8-79a8-48ae-98d9-00838f6db129:33017",
+        "error": "Property 'updatedAt' differs: 2025-12-04T04:31:34.875000000+00:00 vs 2025-12-04T05:05:01.249000000+00:00"
+      },
+      {
+        "node_id": "city_4:7f741ed8-79a8-48ae-98d9-00838f6db129:23475",
+        "error": "Property 'updatedAt' differs: 2025-12-04T04:37:26.573000000+00:00 vs 2025-12-04T05:03:23.249000000+00:00"
+      },
+      {
+        "node_id": "city_4:7f741ed8-79a8-48ae-98d9-00838f6db129:25629",
+        "error": "Property 'updatedAt' differs: 2025-12-04T04:23:05.267000000+00:00 vs 2025-12-04T05:08:46.950000000+00:00"
+      },
+      {
+        "node_id": "city_4:7f741ed8-79a8-48ae-98d9-00838f6db129:23444",
+        "error": "Property 'updatedAt' differs: 2025-12-04T04:42:26.389000000+00:00 vs 2025-12-04T05:01:04.069000000+00:00"
+      },
+      {
+        "node_id": "city_4:7f741ed8-79a8-48ae-98d9-00838f6db129:44318",
+        "error": "Property 'updatedAt' differs: 2025-12-04T04:20:11.462000000+00:00 vs 2025-12-04T05:06:17.170000000+00:00"
+      },
+      {
+        "node_id": "city_4:7f741ed8-79a8-48ae-98d9-00838f6db129:23494",
+        "error": "Property 'updatedAt' differs: 2025-12-04T04:56:42.040000000+00:00 vs 2025-12-04T05:01:28.248000000+00:00"
+      },
+      {
+        "node_id": "city_4:7f741ed8-79a8-48ae-98d9-00838f6db129:23470",
+        "error": "Property 'updatedAt' differs: 2025-12-04T04:12:05.128000000+00:00 vs 2025-12-04T05:01:48.488000000+00:00"
+      },
+      {
+        "node_id": "city_4:7f741ed8-79a8-48ae-98d9-00838f6db129:39252",
+        "error": "Property 'updatedAt' differs: 2025-12-04T04:18:41.351000000+00:00 vs 2025-12-04T05:02:20.915000000+00:00"
+      },
+      {
+        "node_id": "city_4:7f741ed8-79a8-48ae-98d9-00838f6db129:23434",
+        "error": "Property 'updatedAt' differs: 2025-12-04T04:52:17.060000000+00:00 vs 2025-12-04T05:07:15.455000000+00:00"
+      },
+      {
+        "node_id": "city_Halifax_Ma_Us",
+        "error": "Property 'updatedAt' differs: 2025-12-04T04:06:50.187000000+00:00 vs 2025-12-04T05:00:16.600000000+00:00"
+      },
+      {
+        "node_id": "city_4:7f741ed8-79a8-48ae-98d9-00838f6db129:23453",
+        "error": "Property 'updatedAt' differs: 2025-12-04T04:00:33.150000000+00:00 vs 2025-12-04T05:08:46.923000000+00:00"
+      },
+      {
+        "node_id": "city_4:7f741ed8-79a8-48ae-98d9-00838f6db129:25626",
+        "error": "Property 'updatedAt' differs: 2025-12-04T04:58:01.987000000+00:00 vs 2025-12-04T04:58:32.422000000+00:00"
+      },
+      {
+        "node_id": "city_4:7f741ed8-79a8-48ae-98d9-00838f6db129:23451",
+        "error": "Property 'updatedAt' differs: 2025-12-04T04:48:49.497000000+00:00 vs 2025-12-04T05:03:32.444000000+00:00"
+      },
+      {
+        "node_id": "way_1049510107",
+        "error": "Property 'city' differs: North vs Plymouth"
+      },
+      {
+        "node_id": "city_4:7f741ed8-79a8-48ae-98d9-00838f6db129:23428",
+        "error": "Property 'updatedAt' differs: 2025-12-04T04:49:04.528000000+00:00 vs 2025-12-04T05:06:56.979000000+00:00"
+      },
+      {
+        "node_id": "city_South Boston_Ma_Us",
+        "error": "Property 'updatedAt' differs: 2025-12-04T04:43:04.365000000+00:00 vs 2025-12-04T05:01:04.074000000+00:00"
+      },
+      {
+        "node_id": "city_4:7f741ed8-79a8-48ae-98d9-00838f6db129:23460",
+        "error": "Property 'updatedAt' differs: 2025-12-04T04:53:03.221000000+00:00 vs 2025-12-04T05:07:24.680000000+00:00"
+      },
+      {
+        "node_id": "city_4:7f741ed8-79a8-48ae-98d9-00838f6db129:23426",
+        "error": "Property 'updatedAt' differs: 2025-12-04T04:20:11.462000000+00:00 vs 2025-12-04T05:06:17.170000000+00:00"
+      },
+      {
+        "node_id": "city_4:7f741ed8-79a8-48ae-98d9-00838f6db129:23446",
+        "error": "Property 'updatedAt' differs: 2025-12-04T03:42:28.307000000+00:00 vs 2025-12-04T05:08:46.929000000+00:00"
+      },
+      {
+        "node_id": "city_4:7f741ed8-79a8-48ae-98d9-00838f6db129:23436",
+        "error": "Property 'updatedAt' differs: 2025-12-04T04:40:44.355000000+00:00 vs 2025-12-04T04:59:28.837000000+00:00"
+      },
+      {
+        "node_id": "city_4:7f741ed8-79a8-48ae-98d9-00838f6db129:26703",
+        "error": "Property 'updatedAt' differs: 2025-12-04T04:55:18.556000000+00:00 vs 2025-12-04T05:00:55.345000000+00:00"
+      },
+      {
+        "node_id": "way_856093881",
+        "error": "Property 'city' differs: South Boston vs Boston"
+      }
+    ],
+    "label_mismatches": []
+  },
+  "relationships": {
+    "total_neo4j": 18863,
+    "total_exported": 18861,
+    "matched": 18861,
+    "missing_in_neo4j": [],
+    "missing_in_export": [
+      "rel_5:7f741ed8-79a8-48ae-98d9-00838f6db129:1155179901490357584",
+      "rel_5:7f741ed8-79a8-48ae-98d9-00838f6db129:1155179901490355052"
+    ],
+    "property_mismatches": []
+  },
+  "verification_passed": false
+}

@@ -1,0 +1,654 @@
+{
+  "nodes": {
+    "total": 43967,
+    "by_label": {
+      "Entity": 43907,
+      "NaturalWater": 13765,
+      "Attraction": 7590,
+      "Restaurant": 4801,
+      "Pond": 4167,
+      "Park": 3794,
+      "FastFood": 2394,
+      "WaterwayRiver": 2345,
+      "Information": 2103,
+      "Beach": 2053,
+      "Cafe": 1202,
+      "WaterReservoir": 1070,
+      "Coastline": 1066,
+      "Memorial": 1022,
+      "WaterRiver": 859,
+      "Artwork": 789,
+      "Operator": 656,
+      "TourismHotel": 644,
+      "Island": 626,
+      "Reef": 563,
+      "WaterBasin": 540,
+      "Islet": 467,
+      "Museum": 443,
+      "Wastewater": 367,
+      "NaturalBay": 361,
+      "Viewpoint": 352,
+      "City": 351,
+      "Bar": 343,
+      "CampPitch": 337,
+      "ProtectedArea": 317,
+      "Brand": 304,
+      "WaterwayCanal": 291,
+      "AmenityIceCream": 257,
+      "Cape": 254,
+      "BuildingRetail": 239,
+      "Theatre": 219,
+      "Monument": 213,
+      "HistoricRuins": 185,
+      "Wood": 168,
+      "Chalet": 152,
+      "Motel": 142,
+      "Lake": 140,
+      "CampSite": 138,
+      "Marina": 130,
+      "Gallery": 127,
+      "PicnicSite": 111,
+      "Cinema": 103,
+      "ArtsCentre": 103,
+      "GuestHouse": 98,
+      "BuildingHotel": 93,
+      "RecreationGround": 81,
+      "ArchaeologicalSite": 79,
+      "BuildingCommercial": 70,
+      "Dock": 60,
+      "Tomb": 57,
+      "LeisureStadium": 51,
+      "WaterDitch": 49,
+      "Billiards": 47,
+      "Waterfall": 38,
+      "Stone": 37,
+      "WaterCanal": 37,
+      "Apartment": 36,
+      "FoodCourt": 34,
+      "Wetland": 34,
+      "Bench": 33,
+      "NatureReserve": 30,
+      "Nightclub": 28,
+      "Fort": 22,
+      "Grass": 21,
+      "Administrative": 20,
+      "Oxbow": 18,
+      "CaravanSite": 17,
+      "Spring": 15,
+      "Brewery": 15,
+      "Locality": 14,
+      "Zoo": 14,
+      "Wall": 13,
+      "Roof": 13,
+      "ThemePark": 12,
+      "AmusementArcade": 12,
+      "Rock": 12,
+      "StreetLamp": 12,
+      "House": 12,
+      "LeisureSwimmingPool": 12,
+      "Fountain": 11,
+      "ShopBakery": 10,
+      "Square": 10,
+      "ManMadeTower": 10,
+      "WaterPark": 10,
+      "StreetCabinet": 10,
+      "Farmland": 10,
+      "Coffee": 9,
+      "BuildingUniversity": 9,
+      "Ship": 9,
+      "Hostel": 8,
+      "BuildingSchool": 8,
+      "LanduseCommercial": 8,
+      "Network": 7,
+      "Shelter": 7,
+      "Baseball": 7,
+      "VillageGreen": 7,
+      "WaysideShrine": 6,
+      "Swimming": 6,
+      "Guide": 6,
+      "AmericanFootball": 6,
+      "Pedestrian": 6,
+      "Archipelago": 6,
+      "BoundaryStone": 5,
+      "BuildingRuins": 5,
+      "WildernessHut": 5,
+      "Breakwater": 5,
+      "Peak": 4,
+      "State": 4,
+      "ShopConfectionery": 4,
+      "BoatRental": 4,
+      "AmenityDrinkingWater": 4,
+      "Tree": 4,
+      "BareRock": 4,
+      "Aircraft": 4,
+      "Convenience": 4,
+      "BuildingService": 4,
+      "BuildingChurch": 4,
+      "Aquarium": 4,
+      "Cemetery": 4,
+      "Multi": 4,
+      "Lagoon": 4,
+      "Civic": 4,
+      "Castle": 4,
+      "LanduseBasin": 4,
+      "LanduseResidential": 4,
+      "Planetarium": 3,
+      "Deli": 3,
+      "Pastry": 3,
+      "Winery": 3,
+      "Flagpole": 3,
+      "SportsCentre": 3,
+      "Forest": 3,
+      "SummerCamp": 3,
+      "IceHockey": 3,
+      "ReflectingPool": 3,
+      "BuildingCollege": 3,
+      "ShopIceCream": 3,
+      "Fence": 3,
+      "ManMadeBridge": 3,
+      "Scrub": 3,
+      "BuildingResidential": 3,
+      "StorageTank": 3,
+      "Athletics": 3,
+      "Marker": 2,
+      "Caterer": 2,
+      "Quarry": 2,
+      "RailwayCar": 2,
+      "PublicTransportStation": 2,
+      "SurveyPoint": 2,
+      "RangerStation": 2,
+      "LanduseRetail": 2,
+      "WasteDisposal": 2,
+      "Books": 2,
+      "HighwayMilestone": 2,
+      "Clock": 2,
+      "WasteBasket": 2,
+      "AmenityParking": 2,
+      "BeachResort": 2,
+      "Art": 2,
+      "AerialwayStation": 2,
+      "BuildingOffice": 2,
+      "GraveYard": 2,
+      "Battlefield": 2,
+      "BuildingKiosk": 2,
+      "SwimmingArea": 2,
+      "ReservoirCovered": 2,
+      "Barn": 2,
+      "Detached": 2,
+      "Ticket": 2,
+      "LanduseReservoir": 2,
+      "FishPass": 2,
+      "MilitaryBunker": 2,
+      "Weir": 2,
+      "Slipway": 2,
+      "RouteRunning": 2,
+      "Pier": 1,
+      "Trailhead": 1,
+      "HuntingStand": 1,
+      "StopPosition": 1,
+      "BusStop": 1,
+      "PublicTransportPlatform": 1,
+      "Country": 1,
+      "PassingPlace": 1,
+      "RailwayStation": 1,
+      "Bbq": 1,
+      "PicnicTable": 1,
+      "HistoricMilestone": 1,
+      "Seafood": 1,
+      "AlpineHut": 1,
+      "Association": 1,
+      "Cliff": 1,
+      "FitnessStation": 1,
+      "BicycleParking": 1,
+      "Generator": 1,
+      "Rowing": 1,
+      "Vacant": 1,
+      "Soccer": 1,
+      "Climbing": 1,
+      "Atm": 1,
+      "HealthFood": 1,
+      "BuildingStadium": 1,
+      "Marketplace": 1,
+      "Temple": 1,
+      "Bandstand": 1,
+      "PlaceOfWorship": 1,
+      "Warehouse": 1,
+      "HistoricFarm": 1,
+      "Apartments": 1,
+      "TrainStation": 1,
+      "Farmyard": 1,
+      "WaterWell": 1,
+      "LeisureFishing": 1,
+      "BuildingIndustrial": 1,
+      "Playground": 1,
+      "Lighthouse": 1,
+      "AmenityToilets": 1,
+      "LeisureMiniatureGolf": 1,
+      "BuildingConstruction": 1,
+      "Library": 1,
+      "Dam": 1,
+      "Motor": 1,
+      "Tennis": 1,
+      "Windmill": 1,
+      "ManMadeWaterTower": 1,
+      "Grassland": 1,
+      "Path": 1,
+      "BuildingGovernment": 1,
+      "HistoricTower": 1,
+      "CityWall": 1,
+      "Kerb": 1,
+      "BirdHide": 1,
+      "Lock": 1,
+      "Pipeline": 1,
+      "Steps": 1,
+      "Sidewalk": 1,
+      "TollBooth": 1,
+      "EventsVenue": 1,
+      "LeisureTrack": 1,
+      "RetainingWall": 1,
+      "StreamPool": 1,
+      "Mud": 1,
+      "Stream": 1,
+      "LanduseConstruction": 1,
+      "Cabin": 1,
+      "Foot": 1,
+      "RouteRoad": 1,
+      "Moat": 1,
+      "ConferenceCentre": 1,
+      "Garden": 1
+    },
+    "property_stats": {
+      "total": 43967,
+      "no_props": 0,
+      "with_props": 43967
+    }
+  },
+  "relationships": {
+    "total": 18861,
+    "by_type": {
+      "LOCATED_IN": 10533,
+      "MEMBER_OF": 3454,
+      "BRANDED_AS": 3013,
+      "OPERATED_BY": 1494,
+      "IN_STATE": 351,
+      "IN_NETWORK": 12,
+      "IN_COUNTRY": 4
+    },
+    "property_stats": {
+      "total": 18861,
+      "no_props": 15407,
+      "with_props": 3454
+    }
+  },
+  "data_types": {
+    "node_properties": {
+      "id": {
+        "occurrences": 43967
+      },
+      "osmLink": {
+        "occurrences": 42644
+      },
+      "osmType": {
+        "occurrences": 42644
+      },
+      "osmId": {
+        "occurrences": 42644
+      },
+      "latitude": {
+        "occurrences": 40642
+      },
+      "wkt": {
+        "occurrences": 40642
+      },
+      "longitude": {
+        "occurrences": 40642
+      },
+      "name": {
+        "occurrences": 27124
+      },
+      "natural": {
+        "occurrences": 18358
+      },
+      "country": {
+        "occurrences": 11496
+      },
+      "state": {
+        "occurrences": 11480
+      },
+      "water": {
+        "occurrences": 11150
+      },
+      "city": {
+        "occurrences": 10859
+      },
+      "amenity": {
+        "occurrences": 9572
+      },
+      "addrStreet": {
+        "occurrences": 8411
+      },
+      "addrHousenumber": {
+        "occurrences": 8351
+      },
+      "addrState": {
+        "occurrences": 6312
+      },
+      "addrPostcode": {
+        "occurrences": 6269
+      },
+      "website": {
+        "occurrences": 6079
+      },
+      "addrCity": {
+        "occurrences": 6076
+      }
+    },
+    "special_types": {
+      "dates": 1335,
+      "arrays": 0,
+      "numbers": 40980
+    }
+  },
+  "edge_cases": {
+    "test_nodes": [
+      {
+        "internal_id": 1690,
+        "labels": [
+          "Restaurant",
+          "Entity",
+          "Attraction"
+        ],
+        "properties": {
+          "wkt": "Point(-71.063475 42.3531653)",
+          "country": "Us",
+          "city": "Boston",
+          "osmLink": "https://www.openstreetmap.org/node/6448552986",
+          "amenity": "restaurant",
+          "osmId": "6448552986",
+          "latitude": 42.3531653,
+          "name": "Artisan bistro",
+          "osmType": "node",
+          "id": "node_6448552986",
+          "state": "Ma",
+          "longitude": -71.063475
+        },
+        "property_count": 12
+      },
+      {
+        "internal_id": 21331,
+        "labels": [
+          "Entity",
+          "Attraction"
+        ],
+        "properties": {
+          "wkt": "Point(-71.1562276 42.4173849)",
+          "country": "Us",
+          "city": "Arlington",
+          "osmLink": "https://www.openstreetmap.org/node/36303521",
+          "osmId": "36303521",
+          "latitude": 42.4173849,
+          "name": "Central Street Historical District",
+          "tourism": "attraction",
+          "osmType": "node",
+          "id": "node_36303521",
+          "state": "Ma",
+          "longitude": -71.1562276
+        },
+        "property_count": 12
+      },
+      {
+        "internal_id": 21332,
+        "labels": [
+          "Entity",
+          "Attraction"
+        ],
+        "properties": {
+          "wkt": "Point(-70.1084125 41.2800447)",
+          "wheelchair": "yes",
+          "country": "Us",
+          "city": "Nantucket",
+          "osmLink": "https://www.openstreetmap.org/node/60637384",
+          "osmId": "60637384",
+          "latitude": 41.2800447,
+          "tourism": "attraction",
+          "osmType": "node",
+          "id": "node_60637384",
+          "state": "Ma",
+          "longitude": -70.1084125
+        },
+        "property_count": 12
+      },
+      {
+        "internal_id": 21333,
+        "labels": [
+          "Entity",
+          "Park"
+        ],
+        "properties": {
+          "wkt": "Point(-70.1047479 41.285492)",
+          "osmLink": "https://www.openstreetmap.org/node/60673331",
+          "osmId": "60673331",
+          "latitude": 41.285492,
+          "name": "Lilly Pond",
+          "osmType": "node",
+          "id": "node_60673331",
+          "leisure": "park",
+          "longitude": -70.1047479
+        },
+        "property_count": 9
+      },
+      {
+        "internal_id": 21334,
+        "labels": [
+          "Restaurant",
+          "Entity",
+          "Attraction"
+        ],
+        "properties": {
+          "wkt": "Point(-73.229515 42.5126488)",
+          "country": "Us",
+          "city": "Lanesborough",
+          "amenity": "restaurant",
+          "latitude": 42.5126488,
+          "addrHousenumber": "162",
+          "addrPostcode": "01237",
+          "addrStreet": "South Main Street",
+          "osmLink": "https://www.openstreetmap.org/node/62866582",
+          "osmId": "62866582",
+          "name": "Coyote Den",
+          "osmType": "node",
+          "id": "node_62866582",
+          "state": "Ma",
+          "longitude": -73.229515
+        },
+        "property_count": 15
+      },
+      {
+        "internal_id": 21335,
+        "labels": [
+          "Entity",
+          "Attraction",
+          "Viewpoint"
+        ],
+        "properties": {
+          "wkt": "Point(-73.091346 42.627305)",
+          "country": "Us",
+          "city": "Adams",
+          "osmLink": "https://www.openstreetmap.org/node/64607068",
+          "osmId": "64607068",
+          "latitude": 42.627305,
+          "tourism": "viewpoint",
+          "osmType": "node",
+          "id": "node_64607068",
+          "state": "Ma",
+          "longitude": -73.091346
+        },
+        "property_count": 11
+      },
+      {
+        "internal_id": 21336,
+        "labels": [
+          "Entity",
+          "Information"
+        ],
+        "properties": {
+          "wkt": "Point(-71.3470011 42.427476)",
+          "osmLink": "https://www.openstreetmap.org/node/64680337",
+          "osmId": "64680337",
+          "latitude": 42.427476,
+          "name": "GP10",
+          "tourism": "information",
+          "osmType": "node",
+          "id": "node_64680337",
+          "longitude": -71.3470011
+        },
+        "property_count": 9
+      },
+      {
+        "internal_id": 21337,
+        "labels": [
+          "Entity",
+          "CampSite"
+        ],
+        "properties": {
+          "wkt": "Point(-70.6913507 41.8464995)",
+          "osmLink": "https://www.openstreetmap.org/node/64797923",
+          "osmId": "64797923",
+          "latitude": 41.8464995,
+          "tourism": "camp_site",
+          "osmType": "node",
+          "id": "node_64797923",
+          "operator": "Myles Standish State Forest",
+          "longitude": -70.6913507
+        },
+        "property_count": 9
+      },
+      {
+        "internal_id": 21338,
+        "labels": [
+          "Entity",
+          "FastFood"
+        ],
+        "properties": {
+          "wkt": "Point(-71.1368327 41.6980139)",
+          "osmLink": "https://www.openstreetmap.org/node/67268435",
+          "amenity": "fast_food",
+          "osmId": "67268435",
+          "latitude": 41.6980139,
+          "name": "Subway",
+          "osmType": "node",
+          "id": "node_67268435",
+          "brand": "Subway",
+          "longitude": -71.1368327
+        },
+        "property_count": 10
+      },
+      {
+        "internal_id": 21339,
+        "labels": [
+          "Entity",
+          "Attraction"
+        ],
+        "properties": {
+          "wkt": "Point(-71.1785847 42.336113)",
+          "country": "Us",
+          "natural": "hill",
+          "city": "Newton",
+          "latitude": 42.336113,
+          "tourism": "attraction",
+          "osmLink": "https://www.openstreetmap.org/node/67422140",
+          "osmId": "67422140",
+          "name": "Heartbreak Hill (Top/End)",
+          "osmType": "node",
+          "id": "node_67422140",
+          "state": "Ma",
+          "longitude": -71.1785847
+        },
+        "property_count": 13
+      }
+    ],
+    "test_relationships": [
+      {
+        "internal_id": 1152928101676615322,
+        "type": "LOCATED_IN",
+        "start_node_id": 1690,
+        "end_node_id": 23413,
+        "properties": {},
+        "property_count": 0
+      },
+      {
+        "internal_id": 1152928101676634963,
+        "type": "LOCATED_IN",
+        "start_node_id": 21331,
+        "end_node_id": 23419,
+        "properties": {},
+        "property_count": 0
+      },
+      {
+        "internal_id": 1152928101676634964,
+        "type": "LOCATED_IN",
+        "start_node_id": 21332,
+        "end_node_id": 30909,
+        "properties": {},
+        "property_count": 0
+      },
+      {
+        "internal_id": 1152928101676634966,
+        "type": "LOCATED_IN",
+        "start_node_id": 21334,
+        "end_node_id": 65238,
+        "properties": {},
+        "property_count": 0
+      },
+      {
+        "internal_id": 1152928101676634967,
+        "type": "LOCATED_IN",
+        "start_node_id": 21335,
+        "end_node_id": 23466,
+        "properties": {},
+        "property_count": 0
+      },
+      {
+        "internal_id": 1152922604118496089,
+        "type": "OPERATED_BY",
+        "start_node_id": 21337,
+        "end_node_id": 22331,
+        "properties": {},
+        "property_count": 0
+      },
+      {
+        "internal_id": 1152929201188262746,
+        "type": "BRANDED_AS",
+        "start_node_id": 21338,
+        "end_node_id": 22348,
+        "properties": {},
+        "property_count": 0
+      },
+      {
+        "internal_id": 1157431701304005467,
+        "type": "LOCATED_IN",
+        "start_node_id": 21339,
+        "end_node_id": 23426,
+        "properties": {},
+        "property_count": 0
+      },
+      {
+        "internal_id": 1159683501117690715,
+        "type": "LOCATED_IN",
+        "start_node_id": 21339,
+        "end_node_id": 44318,
+        "properties": {},
+        "property_count": 0
+      },
+      {
+        "internal_id": 1157431701304005468,
+        "type": "LOCATED_IN",
+        "start_node_id": 21340,
+        "end_node_id": 23426,
+        "properties": {},
+        "property_count": 0
+      }
+    ]
+  },
+  "potential_issues": []
+}

@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Output files
+output/*.ttl
+output/*.csv
+output/neo4j_import/
+
+# Data files (keep structure, ignore large files)
+data/*.pbf
+data/*.osm
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
